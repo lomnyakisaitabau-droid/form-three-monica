@@ -1,0 +1,173 @@
+<html>
+<head>
+<title>Practical</title>
+<style>
+	.container{
+		height: auto;
+		width:auto;
+		margin:30px;
+		background-color: transparent;
+		padding: 10px;
+		border: 3px outset darkgreen;
+		border-radius:20px;
+		text-align: center;
+		overflow-wrap:break-word;
+		0verflow:auto; }
+
+	.header{background-color:teal;
+		color: white;
+		border-top: 2px outset green;
+		border-radius: 10px 10px 0px 0px;
+		height: 20%;
+		font-size: 9px;
+		overflow-wrap:break-word;
+		overflow: auto;}
+		
+	.header li{list-style-type: none;
+				display:inline-block;
+				}
+	.header li a {text-decoration: none;}
+	
+
+	.button{font-size:20px;
+			border: 2px double darkgreen;
+			background-color: white;
+			border-radius: 0px 10px 0px 10px;}
+
+	.ndani{float:left;
+		width: 40%;
+		height: 60%;
+		background-color: white;
+		overflow-wrap:break-word;
+		overflow: auto;}
+
+	.ndani::after{content:"";
+			
+				display:table;}
+
+	.c{background-color: ghostwhite;
+		width: 60%;
+		height:60%;
+		float:left;
+		overflow-wrap:break-word;
+		overflow: auto;}
+
+	.a{background-color: ghostwhite;
+		height: 50%;
+		overflow: auto;
+		overflow-wrap:break-word;
+		border-right: 2px solid teal;
+		}
+	.b{background-color: ghostwhite;
+		height: 50%;
+		overflow-wrap:break-word;
+		overflow: auto;
+		text-align: center;
+		border-right: 2px solid teal;
+		}
+
+	.b li{list-style-type: none;
+		text-align: center;}
+
+	table{border: 2px solid black;
+		border-collapse: collapse;
+		margin-right: auto;
+		margin-left:auto;
+		width:80%;
+		border-right: none;
+		border-left:none; }
+
+	th,td{border: 2px solid black;
+		border-right: none;
+		border-left:none;
+		text-align: left;}
+	tr:nth-child(odd){background-color: cyan;}
+
+
+	.footer{background-color: teal;
+		height:15%;
+		color:white;
+		border-bottom:2px outset green;
+		border-radius:0px 0px 10px 10px;
+		clear:both;
+		overflow-wrap:break-word;
+		overflow: auto;
+		font-family: monotype corsiva;}
+
+	@media (max-width: 600px) {
+  .header,.ndani,.a,.b,.c,.footer{
+    width: 100%;
+    height:auto;}}
+
+   
+	
+</style>
+
+</head>
+<body>
+	<div class="container">
+<div class="header"> <h1> THE UNITED REPUBLIC OF TANZANIA<br>
+REGIONAL ADMINISTRATION AND LOCAL GOVERNMENT<br>
+ST. MONICA MOSHONO GIRLS SECONDARY SCHOOL WEBSITE
+</h1>
+
+  			<ul>
+			<li><button class="button"><a href="DETAILS.HTML">HOME</a></button></li>
+			<li><button class="button"><a href="#">ABOUT US</a></button></li>
+			<li><button class="button"><a href="#">AUTHORITY</a></button></li>
+			<li><button class="button"><a href="#">REGIONS</a></button></li>
+			<li><button class="button"><a href="#">PROJECTS</a></button></li>
+			<li><button class="button"><a href="#">ICT SERVICES</a></button></li>
+			<li><button class="button"><a href="#">E-LEARNING</a></button></li>
+			<li><button class="button"><a href="#">OTHERS</a></button></li>
+	
+		</ul>
+
+  </div>
+
+<div class="ndani">
+	<div class="a">HON.BEN CARLSON <br><img src="ben.png"alt="Hon mbilinyi"width="200px"height="170px"></div>
+	<div class="b">
+		<hr>QUICK LINKS<hr>
+					<ul>
+						<li><a href="DETAILS.HTML">St.monica Website</a></li>
+						<li><a href="#">NECTA</a></li>
+						<li><a href="#">e-Service</a></li>
+						<li><a href="#">e-Library</a></li>
+	</div>
+
+</div>
+<div class="c"> <b>LIST OF STAKEHOLDERS<b><br>
+				<table>
+					<caption>Stakeholders Details</caption>
+					<tr><th>ID NO</th><th>FIRST NAME</th><th>LAST NAME</th><th>E-MAIL</th></tr>
+					<tr><td>001</td><td>MARK</td><td>KENTY</td><td>kenty@gmail.com</td></tr>
+					<tr><td>002</td><td>ROBI</td><td>JOHSON</td><td>robi@gmail.com</td></tr>
+					<tr><td>003</td><td>SHININA</td><td>PAW</td><td>paw@gmail.com</td></tr>
+				</table>
+				<br>
+
+			<h3>SIGN UP HERE</h3>
+
+		<form action="/action_page.php">
+  				<label for="fname">First name:</label> &emsp;
+  				<input type="text" id="fname" name="fname" value="Ketty"> &emsp;&emsp;&emsp;&emsp;
+
+  				<label for="lname">Last name:</label> &emsp;
+  				<input type="text" id="lname" name="lname" value="Safari"><br><br>
+
+  				<label for="psw">Password:</label>&emsp;
+  				<input type="password" id="psw" name="password" value="Doe"> &emsp;&emsp;&emsp;&emsp;
+
+  				<label for="sex">Sex:</label>&emsp;
+  				<input type="radio" id="sex" name="gender"> Male &emsp;&emsp;&emsp;
+  			    <input type="radio" id="female" name="gender"> Female <br><br>
+
+  				<input type="submit" value="Submit">
+		</form> 
+			
+					</div>
+<div class="footer"> <h1>Here we're to serve you</h1></div>
+</div > 
+</body>
+</html>
